@@ -13,8 +13,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  hooks:
-    # The same prek hooks as the local gate; catches edits made in the GitHub web editor.
+  gate:
+    # The required `gate` check of the main ruleset: the same prek hooks as the local gate; catches edits made in the GitHub web editor.
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

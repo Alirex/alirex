@@ -129,3 +129,7 @@ Generated from `needs.yaml` (`scripts/needs.py render`).
 | `node` (tool) | develop, ci | required | markdownlint and prettier hooks need Node.js on PATH |
 <!-- needs:end -->
 <!-- prettier-ignore-end -->
+
+## License
+
+Texts CC BY 4.0, code and configuration MIT: [LICENSE.md](LICENSE.md). Security reports: [SECURITY.md](SECURITY.md).
