@@ -53,7 +53,7 @@ Not open to work: don't add an "open to" line. Don't fill anything in with guess
 
 ### 🛠️ Tooling and notes
 
-- 🧹 **[pre-commit-just](https://github.com/Alirex/pre-commit-just)**: a pre-commit hook that formats
+- 🧹 **[pre-commit-just](https://github.com/evocaslab/pre-commit-just)**: a pre-commit hook that formats
   justfiles with `just --fmt` (my fork, with my own changes).
 - 🦙 **[ollama_docker_public](https://github.com/Alirex/ollama_docker_public)**: Ollama in Docker with
   GPU support, for running LLMs on your own server.
