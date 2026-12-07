@@ -1,0 +1,6 @@
+id: main
+kind: component
+name: "main"
+tags: [tier]
+lane: Main
+description: "Direct pushes, no branches (tiny docs repo). GitHub shows the README on the profile at once."
