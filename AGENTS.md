@@ -14,11 +14,11 @@ General practices live in HQ: [evocaslab/hq `practices/`](https://github.com/evo
   `practices_search`, `backlog_list`, `backlog_get`; load them with ToolSearch `hq`); fall back to the HQ checkout's
   files and `just` when the server is not connected.
   [Reasoning](https://github.com/evocaslab/hq/blob/main/practices/agent-instructions.md#use-the-mcp-for-practices-and-tasks).
-- Land directly on `main`: this is a tiny docs-only repo, so no worktree or branch is needed. Commit only when
-  `prek run --all-files` passes, and push every commit right away. Read-only questions need no commit.
-- CI (`.github/workflows/ci.yml`, job `gate`, GitHub-hosted) runs the same hooks on every push to `main`; the `main`
-  ruleset requires the `gate` check (admins bypass it for the direct push). Check it after pushing
-  (`gh run list -L 1`) and fix a red run right away. Actions are pinned by full commit SHA; Dependabot updates them.
+- Work on a branch and push every commit right away. Commit only when `prek run --all-files` passes; land by a pull
+  request. Read-only questions need no commit.
+- CI (`.github/workflows/ci.yml`, job `gate`, GitHub-hosted) runs the same hooks on a pull request and on `main`; the
+  `main` ruleset requires the `gate` check, and it is never bypassed. Fix a red run right away. Actions are pinned by
+  full commit SHA; Dependabot updates them.
 - Licenses: texts CC BY 4.0, code and config MIT ([LICENSE.md](LICENSE.md)); the name and portrait are not licensed.
 - Setup once per clone: `prek install` (prek: `uv tool install prek`). markdownlint needs Node.js on PATH.
 - Markdown is formatted by prettier and checked by markdownlint with the default rules; `.markdownlint.yaml` turns a
@@ -46,4 +46,11 @@ General practices live in HQ: [evocaslab/hq `practices/`](https://github.com/evo
 This repo follows [HQ dev-flow](https://github.com/evocaslab/hq/blob/main/practices/dev-flow.md). What runs at each step today is the Atlas model
 `docs/architecture/dev-flow/`; update it in the commit that changes a step.
 
+- T0 commit: the prek commit hooks. T1 push: `prek run --all-files`, advisory. T2 landing: a pull request with the
+  required check `gate`. T3 after merge: `ci.yml` on `main`. T4 nightly: none. A red T3 or T4 blocks a deploy and a
+  release tag, never a landing.
+- A refusal at commit or landing is fixed at its cause on the branch, then run again. Never `--no-verify` or `SKIP=`,
+  never a hand-written push to main; a weakened gate needs a `Gate-change:` line.
+- WIP is committed and pushed to the work branch too. An unlanded or WIP branch merges `origin/main` first, then
+  continues, and lands only by the dev flow.
 - Conformance: dev-flow
