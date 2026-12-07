@@ -40,3 +40,10 @@ General practices live in HQ: [evocaslab/hq `practices/`](https://github.com/evo
   denies them and every denial costs a turn. For a change in many files, Write a script and run it. Reasons:
   [practices/agent-instructions.md](https://github.com/evocaslab/hq/blob/main/practices/agent-instructions.md).
 - Conformance: edit-rule-present
+
+## Development flow
+
+This repo follows [HQ dev-flow](https://github.com/evocaslab/hq/blob/main/practices/dev-flow.md). What runs at each step today is the Atlas model
+`docs/architecture/dev-flow/`; update it in the commit that changes a step.
+
+- Conformance: dev-flow
