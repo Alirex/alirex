@@ -1,0 +1,6 @@
+id: t2
+kind: component
+name: "T2 pull request"
+tags: [tier]
+lane: Land
+description: "Work on a branch, push every commit (T1: prek run --all-files, advisory), land by a pull request with the required check gate."

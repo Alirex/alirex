@@ -3,4 +3,4 @@ kind: component
 name: "main"
 tags: [tier]
 lane: Main
-description: "Direct pushes, no branches (tiny docs repo). GitHub shows the README on the profile at once."
+description: "Changes only by a merged pull request. GitHub shows the README on the profile at once."
