@@ -1,0 +1,10 @@
+# This repo's development flow: its kind, the command of each tier and the version of the checker.
+kind = "notes"
+tool = "0.2.0"
+
+[tiers]
+T0 = "git commit"
+T1 = "prek run --all-files"
+T2 = "gh pr create"
+T3 = "uvx prek run --all-files"
+T4 = "uvx prek run gitleaks-history --hook-stage manual --all-files"
