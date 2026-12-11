@@ -2,8 +2,7 @@
 
 - **Texts** (`README.md` and the other Markdown files): Creative Commons Attribution 4.0 International (CC BY 4.0),
   <https://creativecommons.org/licenses/by/4.0/legalcode>. Credit: "Alirex, <https://github.com/Alirex/alirex>".
-- **Code and configuration** (`scripts/`, `.github/`, hook and tool configs): the MIT License below.
-- `scripts/needs.py` is vendored from [evocaslab/hq](https://github.com/evocaslab/hq) and keeps its own terms.
+- **Code and configuration** (`.github/`, hook and tool configs): the MIT License below.
 - **Not licensed for reuse (all rights reserved):** the name "Alirex" as a personal identity, portraits and photos.
 
 ## MIT License
