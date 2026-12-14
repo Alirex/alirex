@@ -58,3 +58,6 @@ dev-flow: notes
 - WIP is committed and pushed to the work branch too. An unlanded or WIP branch merges `origin/main` first, then
   continues, and lands only by the dev flow.
 - Conformance: dev-flow
+
+- Changelog: a user-visible change names itself with a `changelog:` line in its commit message
+  (`changelog: none` for an internal change).

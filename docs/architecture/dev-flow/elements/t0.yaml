@@ -3,4 +3,4 @@ kind: component
 name: "T0 commit"
 tags: [tier]
 lane: Commit
-description: "The prek commit hooks; prek run --all-files must pass before a commit. pre-commit-update runs only by hand."
+description: "The prek commit hooks; prek run --all-files must pass before a commit. pre-commit-update runs only by hand. The `dev-flow` hook runs `tierline check` on the flow's wiring."
