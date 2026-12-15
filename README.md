@@ -4,9 +4,14 @@
 
 ⚙️ **I build systems and automate the boring parts.**
 
+Full-Stack Developer · Software Architect · Teacher
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-alirex--prime-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/alirex-prime/)
 [![crates.io](https://img.shields.io/badge/crates.io-Alirex-E6B14C?style=for-the-badge&logo=rust&logoColor=black)](https://crates.io/users/Alirex)
 [![PyPI](https://img.shields.io/badge/PyPI-uv--upx-3775A9?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/uv-upx/)
+
+Links: [LinkedIn](https://www.linkedin.com/in/alirex-prime/) · [crates.io](https://crates.io/users/Alirex) ·
+[PyPI](https://pypi.org/project/uv-upx/) · [EvoCAS Lab](https://github.com/evocaslab)
 
 </div>
 
@@ -30,6 +35,18 @@ Not open to work: don't add an "open to" line. Don't fill anything in with guess
 - 🤖 Local LLMs on my own GPU, with Ollama in Docker
 - 📝 Notes on code style, linters, pre-commit hooks and dependencies
 - 🛡️ Cybersecurity: I have built solutions for the CryEye / CQR security platforms
+
+## 🧪 EvoCAS Lab
+
+[EvoCAS Lab](https://github.com/evocaslab) is my lab for small, checkable developer tools. Some public ones:
+
+- 🛣️ **[routes](https://github.com/evocaslab/routes)**: named routes for Rust web services, with a
+  literal-count ratchet.
+- 📏 **[tierline](https://github.com/evocaslab/tierline)**: checks a repo's development flow offline: gate
+  tiers, time budgets and wiring.
+- ✅ **[public-ready](https://github.com/evocaslab/public-ready)**: checks whether a repo is ready to go public.
+- 📋 **[needs](https://github.com/evocaslab/needs)**: checks a machine against a repo's `needs.yaml`.
+- 🛡️ **[svgward](https://github.com/evocaslab/svgward)**: checks and sanitises SVG files against an allowlist.
 
 ## 📦 Selected projects
 
