@@ -24,7 +24,7 @@ upgrades, project layout, linters and formatters.
 🎓 I'm also studying for a master's degree in Software Engineering and AI at Neoversity.
 
 <!--
-Full name and location stay out on purpose (maintainer's answer, evocaslab/hq#14).
+Full name and location stay out on purpose (maintainer's answer).
 Not open to work: don't add an "open to" line. Don't fill anything in with guesses.
 -->
 
