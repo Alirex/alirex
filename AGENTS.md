@@ -36,6 +36,7 @@ read them there. This file is this repo's binding version; it wins where the two
 - Change repo files with the Edit and Write tools, never `cat >`, `sed -i` or a heredoc through Bash: the command guard
   denies them and every denial costs a turn. For a change in many files, Write a script and run it.
 - Conformance: edit-rule-present
+- Versioning: none (a profile page; nothing is released).
 
 ## Development flow
 
