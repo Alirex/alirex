@@ -9,6 +9,11 @@ on:
 permissions:
   contents: read
 
+# A newer push to a pull request cancels its older run; runs on main always finish.
+concurrency:
+  group: dev-flow-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   dev-flow:
     runs-on: ubuntu-latest
