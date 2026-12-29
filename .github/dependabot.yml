@@ -1,4 +1,4 @@
-# Keeps the SHA-pinned actions in .github/workflows and the hook revisions up to date.
+# Keeps the SHA-pinned actions in .github/workflows and the pre-commit hook revisions up to date.
 version: 2
 updates:
   - package-ecosystem: github-actions
