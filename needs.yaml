@@ -1,6 +1,6 @@
 # What this repo needs, by context. Schema and rules: HQ practices/needs-by-context.md.
 # Docs-only profile repo: the README is the GitHub profile, CI runs the same prek hooks.
-# Install: uv tool install evocaslab-needs==0.1.2
+# Install: uv tool install evocaslab-needs==0.2.0
 # Check:  needs lint && needs check --context develop
 # Render: needs render   (the README table between the needs markers)
 version: 1
@@ -33,7 +33,7 @@ needs:
     why: checks and renders needs.yaml by hand
     fallback: the needs-fresh hook installs its own copy
     check: command
-    fix: uv tool install evocaslab-needs==0.1.2
+    fix: uv tool install evocaslab-needs==0.2.0
   - kind: tool
     name: gh
     contexts: [develop]
